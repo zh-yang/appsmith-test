@@ -3,9 +3,9 @@
   "allowAddNewRow": true,
   "animateLoading": true,
   "borderColor": "#E0DEDE",
-  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderRadius": "1.5rem",
   "borderWidth": "1",
-  "bottomRow": 34,
+  "bottomRow": 88,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -53,6 +53,7 @@
   ],
   "columnUpdatedAt": 1776239481386,
   "columnWidthMap": {},
+  "compactMode": "DEFAULT",
   "customIsLoading": false,
   "customIsLoadingValue": "",
   "defaultPageSize": 0,
@@ -64,9 +65,6 @@
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
-    },
-    {
-      "key": "borderRadius"
     },
     {
       "key": "boxShadow"
@@ -180,7 +178,7 @@
   "isVisibleSearch": true,
   "key": "ax27y6z2nv",
   "label": "Data",
-  "leftColumn": 11,
+  "leftColumn": 0,
   "minWidth": 450,
   "mobileBottomRow": 34,
   "mobileLeftColumn": 11,
@@ -738,13 +736,13 @@
   },
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 45,
+  "rightColumn": 64,
   "searchKey": "",
   "serverSidePaginationEnabled": true,
   "showInlineEditingOptionDropdown": true,
   "tableData": "{{Select_carrier_user1.data}}",
   "textSize": "0.875rem",
-  "topRow": 6,
+  "topRow": 0,
   "totalRecordsCount": "{{Total_record_carrier_user1.data[0].count}}",
   "type": "TABLE_WIDGET_V2",
   "version": 2,
